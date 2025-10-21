@@ -1,6 +1,11 @@
-h1{
+*{
+    margin:0 ;
+    padding: 0;
+}
+header{
 color: white;
 background-color: orange; 
+padding: 20px;
 }
 body{
     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1P4lXbr1HpOQeaudz6BkEZsnyplYRyVoq5g&s);
@@ -12,6 +17,12 @@ body{
     background-color: orange;
     color: white;
 }
-h4{
+h2{
     color: orange;
+}
+h2:hover{
+    color: #F25912;
+}
+header:hover{
+    color: black;
 }
