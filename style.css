@@ -1,0 +1,17 @@
+h1{
+color: white;
+background-color: orange; 
+}
+body{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1P4lXbr1HpOQeaudz6BkEZsnyplYRyVoq5g&s);
+    background-size: 50%;
+    background-repeat: no-repeat;
+    background-position-x: right;
+}
+.head1{
+    background-color: orange;
+    color: white;
+}
+h4{
+    color: orange;
+}
